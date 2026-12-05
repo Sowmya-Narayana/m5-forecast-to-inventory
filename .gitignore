@@ -1,0 +1,10 @@
+# Kaggle data is not redistributed: download it yourself (see README)
+data/
+raw/
+results/cache/
+*.pkl
+*.parquet
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.log

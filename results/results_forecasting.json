@@ -1,0 +1,414 @@
+{
+  "stockouts": {
+    "zero_share_raw": 0.6135336085938798,
+    "not_on_sale_share": 0.0201715810708204,
+    "share_of_zero_days_flagged": 0.2433196530836896,
+    "share_of_zero_days_stockout_short": 0.03855795095796326,
+    "share_of_zero_days_inactive_long": 0.20476170212572634,
+    "series_with_any_stockout": 0.837126926861266,
+    "true_zero_demand_share": 0.5374162789553345,
+    "item_days_flagged_share": 0.14734890303317566,
+    "median_run_days": 9.0,
+    "lost_units_2y": 1080536.0,
+    "lost_revenue_2y": 2945558.0,
+    "lost_share_of_demand_revenue": 0.033643923699855804,
+    "lost_share_of_demand_units": 0.037476152181625366,
+    "by_category": {
+      "FOODS": 0.03840000182390213,
+      "HOBBIES": 0.017999999225139618,
+      "HOUSEHOLD": 0.03150000050663948
+    },
+    "by_state": {
+      "CA": 0.03350000083446503,
+      "TX": 0.03240000084042549,
+      "WI": 0.03519999980926514
+    }
+  },
+  "anatomy": {
+    "series": 30490,
+    "zero_share_last2y": 0.6135336085938798,
+    "zero_share_clean_days": 0.5374162789553345,
+    "top20pct_items_unit_share": 0.6732426285743713,
+    "classes": [
+      {
+        "cls": "Erratic",
+        "series": 1430,
+        "units": 4568596.0,
+        "dollars": 7604831.0,
+        "share_series": 0.0469,
+        "share_units": 0.16459999978542328,
+        "share_dollars": 0.08990000188350677
+      },
+      {
+        "cls": "Intermittent",
+        "series": 21531,
+        "units": 7716809.0,
+        "dollars": 35794500.0,
+        "share_series": 0.7062,
+        "share_units": 0.27810001373291016,
+        "share_dollars": 0.42309999465942383
+      },
+      {
+        "cls": "Lumpy",
+        "series": 3601,
+        "units": 2806687.0,
+        "dollars": 5883801.0,
+        "share_series": 0.1181,
+        "share_units": 0.10109999775886536,
+        "share_dollars": 0.06949999928474426
+      },
+      {
+        "cls": "Smooth",
+        "series": 3924,
+        "units": 12660000.0,
+        "dollars": 35322268.0,
+        "share_series": 0.1287,
+        "share_units": 0.4562000036239624,
+        "share_dollars": 0.41749998927116394
+      },
+      {
+        "cls": "Too sparse",
+        "series": 4,
+        "units": 1.0,
+        "dollars": 4.960000038146973,
+        "share_series": 0.0001,
+        "share_units": 0.0,
+        "share_dollars": 0.0
+      }
+    ]
+  },
+  "snap": [
+    {
+      "state": "CA",
+      "category": "FOODS",
+      "uplift": 0.1332,
+      "ci_low": 0.0952,
+      "ci_high": 0.1726,
+      "event_Cultural": -0.0915,
+      "event_National": -0.5304,
+      "event_Religious": 0.0105,
+      "event_Sporting": -0.0295
+    },
+    {
+      "state": "CA",
+      "category": "HOUSEHOLD",
+      "uplift": 0.0305,
+      "ci_low": 0.0226,
+      "ci_high": 0.0385,
+      "event_Cultural": -0.1243,
+      "event_National": 0.0218,
+      "event_Religious": -0.0042,
+      "event_Sporting": -0.0691
+    },
+    {
+      "state": "CA",
+      "category": "HOBBIES",
+      "uplift": 0.0244,
+      "ci_low": 0.0127,
+      "ci_high": 0.0361,
+      "event_Cultural": -0.0784,
+      "event_National": -0.1114,
+      "event_Religious": 0.0075,
+      "event_Sporting": -0.074
+    },
+    {
+      "state": "TX",
+      "category": "FOODS",
+      "uplift": 0.1877,
+      "ci_low": 0.1479,
+      "ci_high": 0.229,
+      "event_Cultural": -0.0188,
+      "event_National": -0.5029,
+      "event_Religious": 0.0253,
+      "event_Sporting": -0.0143
+    },
+    {
+      "state": "TX",
+      "category": "HOUSEHOLD",
+      "uplift": 0.0226,
+      "ci_low": 0.0135,
+      "ci_high": 0.0319,
+      "event_Cultural": -0.1145,
+      "event_National": 0.0022,
+      "event_Religious": 0.0132,
+      "event_Sporting": -0.0474
+    },
+    {
+      "state": "TX",
+      "category": "HOBBIES",
+      "uplift": 0.0155,
+      "ci_low": 0.0037,
+      "ci_high": 0.0274,
+      "event_Cultural": -0.074,
+      "event_National": -0.0615,
+      "event_Religious": 0.0023,
+      "event_Sporting": -0.0569
+    },
+    {
+      "state": "WI",
+      "category": "FOODS",
+      "uplift": 0.3256,
+      "ci_low": 0.2769,
+      "ci_high": 0.3762,
+      "event_Cultural": -0.1069,
+      "event_National": -0.5812,
+      "event_Religious": 0.0201,
+      "event_Sporting": -0.0158
+    },
+    {
+      "state": "WI",
+      "category": "HOUSEHOLD",
+      "uplift": 0.0365,
+      "ci_low": 0.015,
+      "ci_high": 0.0586,
+      "event_Cultural": -0.1323,
+      "event_National": -0.2693,
+      "event_Religious": -0.0009,
+      "event_Sporting": -0.0718
+    },
+    {
+      "state": "WI",
+      "category": "HOBBIES",
+      "uplift": 0.0155,
+      "ci_low": 0.0003,
+      "ci_high": 0.0309,
+      "event_Cultural": -0.0958,
+      "event_National": -0.1999,
+      "event_Religious": 0.0114,
+      "event_Sporting": -0.1023
+    }
+  ],
+  "price_events": [
+    {
+      "event": "Price cut \u226510%",
+      "category": "FOODS",
+      "events": 6203,
+      "avg_price_change": -0.2707,
+      "lift": 0.2837,
+      "lift_ci_low": 0.2447,
+      "lift_ci_high": 0.3229,
+      "implied_elasticity": -0.7913
+    },
+    {
+      "event": "Price cut \u226510%",
+      "category": "HOUSEHOLD",
+      "events": 1421,
+      "avg_price_change": -0.3874,
+      "lift": 0.2846,
+      "lift_ci_low": 0.2211,
+      "lift_ci_high": 0.3602,
+      "implied_elasticity": -0.5111
+    },
+    {
+      "event": "Price cut \u226510%",
+      "category": "HOBBIES",
+      "events": 657,
+      "avg_price_change": -0.2942,
+      "lift": 0.688,
+      "lift_ci_low": 0.5637,
+      "lift_ci_high": 0.8106,
+      "implied_elasticity": -1.5027
+    },
+    {
+      "event": "Price cut \u226510%",
+      "category": "ALL",
+      "events": 8281,
+      "avg_price_change": -0.294,
+      "lift": 0.3121,
+      "lift_ci_low": 0.2812,
+      "lift_ci_high": 0.3463,
+      "implied_elasticity": -0.7801
+    },
+    {
+      "event": "Price rise \u226510%",
+      "category": "FOODS",
+      "events": 4452,
+      "avg_price_change": 0.2126,
+      "lift": 0.6757,
+      "lift_ci_low": 0.6244,
+      "lift_ci_high": 0.7321,
+      "implied_elasticity": 2.6782
+    },
+    {
+      "event": "Price rise \u226510%",
+      "category": "HOUSEHOLD",
+      "events": 1001,
+      "avg_price_change": 0.2001,
+      "lift": 0.5968,
+      "lift_ci_low": 0.5181,
+      "lift_ci_high": 0.6906,
+      "implied_elasticity": 2.5661
+    },
+    {
+      "event": "Price rise \u226510%",
+      "category": "HOBBIES",
+      "events": 313,
+      "avg_price_change": 0.185,
+      "lift": 0.282,
+      "lift_ci_low": 0.1807,
+      "lift_ci_high": 0.3978,
+      "implied_elasticity": 1.4631
+    },
+    {
+      "event": "Price rise \u226510%",
+      "category": "ALL",
+      "events": 5766,
+      "avg_price_change": 0.2089,
+      "lift": 0.6377,
+      "lift_ci_low": 0.5944,
+      "lift_ci_high": 0.6819,
+      "implied_elasticity": 2.6005
+    }
+  ],
+  "inactive_at_origin": {
+    "1857": 572,
+    "1885": 489,
+    "1913": 357
+  },
+  "raw_vs_corrected": {
+    "fold": 3,
+    "wrmsse_raw_training": 0.8258403501271079,
+    "wrmsse_corrected": 0.8129135318024344,
+    "bias_raw_pct": -9.657992652341141,
+    "bias_corrected_pct": -4.142239754942144,
+    "bias_raw_fast_movers_pct": -8.284340374263666,
+    "bias_corrected_fast_movers_pct": -3.391556592230416
+  },
+  "feature_importance_top10": {
+    "rm364": 0.3746,
+    "rm90": 0.2564,
+    "rm180": 0.0617,
+    "dow_mean4": 0.0532,
+    "rm28": 0.0359,
+    "zero90": 0.0353,
+    "wday": 0.0274,
+    "price_rel": 0.0231,
+    "lag364": 0.0229,
+    "rstd28": 0.0172
+  },
+  "backtest": [
+    {
+      "model": "Gradient boosting (global)",
+      "rmsse_mean": 0.7652,
+      "wrmsse": 0.809,
+      "mae": 1.017,
+      "bias_pct": -1.5809,
+      "rmsse_Smooth": 0.8119,
+      "rmsse_Erratic": 0.7808,
+      "rmsse_Intermittent": 0.7562,
+      "rmsse_Lumpy": 0.758
+    },
+    {
+      "model": "Croston (SBA)",
+      "rmsse_mean": 0.777,
+      "wrmsse": 0.8351,
+      "mae": 1.0252,
+      "bias_pct": -8.5495,
+      "rmsse_Smooth": 0.8519,
+      "rmsse_Erratic": 0.7994,
+      "rmsse_Intermittent": 0.7637,
+      "rmsse_Lumpy": 0.7601
+    },
+    {
+      "model": "Moving average (28d)",
+      "rmsse_mean": 0.7776,
+      "wrmsse": 0.8358,
+      "mae": 1.0322,
+      "bias_pct": -3.7189,
+      "rmsse_Smooth": 0.8453,
+      "rmsse_Erratic": 0.7999,
+      "rmsse_Intermittent": 0.7655,
+      "rmsse_Lumpy": 0.7621
+    },
+    {
+      "model": "TSB",
+      "rmsse_mean": 0.7797,
+      "wrmsse": 0.8367,
+      "mae": 1.0365,
+      "bias_pct": -1.57,
+      "rmsse_Smooth": 0.8455,
+      "rmsse_Erratic": 0.7988,
+      "rmsse_Intermittent": 0.7683,
+      "rmsse_Lumpy": 0.7629
+    },
+    {
+      "model": "Seasonal naive",
+      "rmsse_mean": 1.012,
+      "wrmsse": 1.0718,
+      "mae": 1.2201,
+      "bias_pct": -4.9758,
+      "rmsse_Smooth": 1.0469,
+      "rmsse_Erratic": 1.0009,
+      "rmsse_Intermittent": 1.0091,
+      "rmsse_Lumpy": 0.9916
+    }
+  ],
+  "backtest_headline": {
+    "gb_wrmsse": 0.8090433945536833,
+    "naive_wrmsse": 1.0718314622225906,
+    "improvement_vs_naive_pct": 24.517666902964386,
+    "improvement_vs_ma_pct": 3.2003622423910194,
+    "gb_bias_pct": -1.5809398219786468
+  },
+  "coverage": [
+    {
+      "q": 0.5,
+      "negative_binomial": 0.6883,
+      "poisson": 0.7141,
+      "normal": 0.6632
+    },
+    {
+      "q": 0.8,
+      "negative_binomial": 0.8672,
+      "poisson": 0.865,
+      "normal": 0.8241
+    },
+    {
+      "q": 0.9,
+      "negative_binomial": 0.9305,
+      "poisson": 0.9175,
+      "normal": 0.8833
+    },
+    {
+      "q": 0.95,
+      "negative_binomial": 0.959,
+      "poisson": 0.9435,
+      "normal": 0.9171
+    },
+    {
+      "q": 0.99,
+      "negative_binomial": 0.9813,
+      "poisson": 0.9707,
+      "normal": 0.9556
+    }
+  ],
+  "hierarchy": {
+    "rmsse": [
+      {
+        "level": "Total (3 stores)",
+        "Bottom-up": 0.3891,
+        "Direct": 0.423,
+        "Top-down": 0.423
+      },
+      {
+        "level": "Store",
+        "Bottom-up": 0.4408,
+        "Direct": 0.5212,
+        "Top-down": 0.525
+      },
+      {
+        "level": "Store x department",
+        "Bottom-up": 0.6653,
+        "Direct": 0.7005,
+        "Top-down": 0.7474
+      },
+      {
+        "level": "Item",
+        "Bottom-up": 0.728,
+        "Direct": 0.728,
+        "Top-down": 0.7229
+      }
+    ],
+    "direct_total_vs_item_sum_gap": 0.031011355525453768
+  }
+}

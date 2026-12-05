@@ -1,0 +1,162 @@
+{
+  "accuracy_by_level": [
+    {
+      "level": "Item",
+      "Gradient boosting": 0.728,
+      "Moving average (28d)": 0.7312,
+      "Seasonal naive": 0.957,
+      "TSB": 0.7318,
+      "gb_vs_ma_pct": 0.4321
+    },
+    {
+      "level": "Store x department",
+      "Gradient boosting": 0.6653,
+      "Moving average (28d)": 1.0878,
+      "Seasonal naive": 0.9887,
+      "TSB": 1.0942,
+      "gb_vs_ma_pct": 38.8387
+    },
+    {
+      "level": "Store",
+      "Gradient boosting": 0.4408,
+      "Moving average (28d)": 1.1187,
+      "Seasonal naive": 0.7144,
+      "TSB": 1.1143,
+      "gb_vs_ma_pct": 60.5944
+    },
+    {
+      "level": "Total (3 stores)",
+      "Gradient boosting": 0.3891,
+      "Moving average (28d)": 1.2018,
+      "Seasonal naive": 0.6462,
+      "TSB": 1.1938,
+      "gb_vs_ma_pct": 67.6222
+    }
+  ],
+  "sales_vs_demand_view": {
+    "policy": "B",
+    "target": 0.998,
+    "fill_rate_on_raw_sales": 0.9861736305360428,
+    "fill_rate_on_demand": 0.9863616473944772,
+    "lost_margin_on_raw_sales": 9412.670573782176,
+    "lost_margin_on_demand": 9485.791285838932,
+    "hidden_lost_margin_pct": 0.7708446227982724
+  },
+  "inventory": {
+    "lead_time": 3,
+    "review_days": 7,
+    "margin": 0.25,
+    "holding_per_year": 0.25,
+    "critical_ratio": 0.9811827956989247,
+    "series": 9147,
+    "days": 84,
+    "inventory_at_equal_fill": {
+      "95": {
+        "A": 342863.67597235966,
+        "B": 313879.7423105309,
+        "C": 340186.48973666155,
+        "C_vs_A_pct": 0.7808311067381557,
+        "B_vs_A_pct": 8.453486237534625
+      },
+      "97": {
+        "A": 476803.9490506045,
+        "B": 387855.5899570276,
+        "C": 501767.35528685746,
+        "C_vs_A_pct": -5.235570360933295,
+        "B_vs_A_pct": 18.655122146259018
+      }
+    },
+    "best_by_policy": [
+      {
+        "policy": "A",
+        "target": 0.998,
+        "fill_rate": 0.9728,
+        "avg_inventory_value": 513032.2895,
+        "lost_margin": 21417.9786,
+        "holding_cost": 29516.927,
+        "total_cost": 50934.9056
+      },
+      {
+        "policy": "B",
+        "target": 0.998,
+        "fill_rate": 0.9864,
+        "avg_inventory_value": 519838.5372,
+        "lost_margin": 9485.7913,
+        "holding_cost": 29908.5194,
+        "total_cost": 39394.3107
+      },
+      {
+        "policy": "C",
+        "target": 0.99,
+        "fill_rate": 0.9686,
+        "avg_inventory_value": 479824.535,
+        "lost_margin": 23861.371,
+        "holding_cost": 27606.3438,
+        "total_cost": 51467.7149
+      }
+    ],
+    "cost_saving_C_vs_A_pct": -1.0460592159405868,
+    "cost_saving_B_vs_A_pct": 22.657536712667238,
+    "achieved_fill_by_target": [
+      {
+        "target": 0.9,
+        "A": 0.9017,
+        "B": 0.9176,
+        "C": 0.9037
+      },
+      {
+        "target": 0.95,
+        "A": 0.926,
+        "B": 0.9428,
+        "C": 0.9356
+      },
+      {
+        "target": 0.98,
+        "A": 0.945,
+        "B": 0.9612,
+        "C": 0.9564
+      }
+    ]
+  },
+  "spare_parts": {
+    "series": 1018,
+    "lead_time": 14,
+    "stockout_cost_x_price": 3.0,
+    "critical_ratio": 0.9984043765671302,
+    "best": [
+      {
+        "policy": "A",
+        "target": 0.999,
+        "fill_rate": 0.9444,
+        "avg_inventory_value": 61744.0844,
+        "total_cost": 38856.0222
+      },
+      {
+        "policy": "C",
+        "target": 0.999,
+        "fill_rate": 0.9561,
+        "avg_inventory_value": 78098.9195,
+        "total_cost": 30442.9033
+      },
+      {
+        "policy": "T",
+        "target": 0.999,
+        "fill_rate": 0.9454,
+        "avg_inventory_value": 80286.8425,
+        "total_cost": 37789.946
+      }
+    ],
+    "cycle_service_at_95": {
+      "A": 0.9017,
+      "T": 0.8996,
+      "C": 0.9251
+    },
+    "cycle_service_at_99": {
+      "A": 0.93,
+      "T": 0.9294,
+      "C": 0.9511
+    },
+    "cost_saving_C_vs_A_pct": 21.652033439458627,
+    "cost_saving_T_vs_A_pct": 2.7436577504416304
+  }
+}
